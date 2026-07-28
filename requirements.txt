@@ -1,0 +1,5 @@
+matplotlib>=3.7.0
+matplotlib-inline>=0.1.6
+ipykernel>=6.0.0
+numpy
+qiskit
