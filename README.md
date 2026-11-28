@@ -21,5 +21,5 @@ To run the notebooks locally, ensure you have Python 3.9+ installed, then follow
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/YOUR_USERNAME/quantum-foundations-qiskit.git](https://github.com/YOUR_USERNAME/quantum-foundations-qiskit.git)
-   cd quantum-foundations-qiskit
+   git clone https://github.com/sumeyyenuresin/Qiskit_Giris.git
+   cd Qiskit_Giris
