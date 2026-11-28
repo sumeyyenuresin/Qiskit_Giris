@@ -3,3 +3,4 @@ matplotlib-inline>=0.1.6
 ipykernel>=6.0.0
 numpy
 qiskit
+qiskit-aer
