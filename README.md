@@ -8,8 +8,8 @@ This repository contains a comprehensive 4-part Jupyter Notebook series designed
 
 | Notebook | Title | Key Topics Covered |
 | :--- | :--- | :--- |
-| **`01_basics_of_quantum_information.ipynb`** | Basics of Quantum Information | Qubits, superposition, Bloch sphere representation, Pauli gates ($X, Y, Z$), Hadamard gate, CNOT, Bell states, and quantum measurement principles. |
-| **`02_fundamentals_of_quantum_algorithms.ipynb`** | Fundamentals of Quantum Algorithms | Quantum teleportation protocol, Phase Kickback mechanism, Deutsch-Jozsa algorithm, and Grover's search algorithm. |
+| **`01_qiskite_giris.ipynb`** | Basics of Quantum Information | Qubits, superposition, Bloch sphere representation, Pauli gates ($X, Y, Z$), Hadamard gate, CNOT, Bell states, and quantum measurement principles. |
+| **`02_kuantum_algoritmalari_ve_protokolleri.ipynb`** | Fundamentals of Quantum Algorithms | Quantum teleportation protocol, Phase Kickback mechanism, Deutsch-Jozsa algorithm, and Grover's search algorithm. |
 | **`03_open_systems_and_density_matrices.ipynb`** | Open Quantum Systems & Density Matrices | Pure vs. mixed states, Density Matrix ($\rho$) formulation, partial trace, subsystem entanglement, Kraus operators, and quantum noise channels (depolarizing, amplitude damping). |
 | **`04_quantum_hardware_and_qec.ipynb`** | Quantum Hardware & Error Correction | IBM Quantum Runtime API, hardware noise models ($T_1/T_2$ relaxation, readout errors), No-Cloning theorem, 3-qubit bit-flip code, and syndrome measurement. |
 
